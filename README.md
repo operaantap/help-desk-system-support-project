@@ -43,5 +43,5 @@ Cybersecurity & Network Engineering Enthusiast
 LinkedIn: https://www.linkedin.com/posts/michael-olayiwola-9208a417b_help-desk-and-system-support-project-activity-7407357548200316929-iXob?utm_source=share&utm_medium=member_desktop&rcm=ACoAACqrGigBFKU2Gje4wXgatg19iTcdCoYZDdc
 
 
-## 📌 Notes
+## Notes
 This project was created as part of a hands-on learning journey toward IT support, network engineering, and cybersecurity roles.
